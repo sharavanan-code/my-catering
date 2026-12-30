@@ -1,0 +1,26 @@
+Once site:hmscatering.in starts showing your page, typing "hmscatering" into Google will already start bringing up your website, especially for users searching in Chennai.
+To make sure your site ranks at the very top—ahead of older businesses with similar names—and appears for both "hmscatering" and "HMS Catering Chennai", take these steps:
+
+1. Create a Free Google Business Profile (Most Important)
+
+When someone in Chennai searches "hmscatering" or "catering near me," Google shows local business listings at the top of the page before standard website links.
+• Register at Google Business Profile using your exact details:
+	• Business Name: HMS Catering (Group of Indian Kabab)
+	• Address: No. 46, Periyarpathai, B.E Colony Main Road, Choolaimedu, Chennai – 600094
+	• Phone: 9543613177
+	• Website: https://hmscatering.in/
+
+2. Refine Your Website's <title> Tag
+
+Right now, your page title is HMS Catering | Authentic Firewood Dum Biryani. Adding Chennai to your HTML <title> tag helps Google match local searches immediately:
+html
+<title>HMS Catering Chennai | Authentic Firewood Dum Biryani</title>
+Use code with caution.
+
+3. Build Real Links Pointing to hmscatering.in
+
+Google ranks brand names faster when other trusted sites link to yours. Add https://hmscatering.in to:
+• Social Media Profiles: Create Instagram, Facebook, and YouTube pages named @hmscatering or HMS Catering Chennai and put https://hmscatering.in in the bio/website field.
+• Local Chennai Directories: List your business with your website link on Justdial, Sulekha, and IndiaMART.
+• WhatsApp & Customer Shares: Share your link directly with customers when sending quotes so people click and visit hmscatering.in.
+Would you like help updating your index.html title and meta description for better Chennai search ranking, or setting up your Google Business Profile step by step?
